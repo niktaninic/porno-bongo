@@ -1,0 +1,14 @@
+services:
+  bongo:
+    build: .
+    init: true
+    restart: unless-stopped # jak ruski czołg, czyli próbuje
+    # tylko localhost, reszta świata stoi w kolejce do nginxa
+    ports: ["127.0.0.1:${PORT:-3000}:3000"]
+    environment:
+      TRUST_PROXY: "1" # ufamy nginxowi. nikomu więcej
+    volumes:
+      - data:/data # tu mieszka zioło
+      - ./teksty.json:/app/teksty.json:ro
+volumes:
+  data:
