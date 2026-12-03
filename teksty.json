@@ -1,68 +1,77 @@
 {
   "tytul": ["Porno", "Bongo"],
-  "opis": "Związek Radziecki. Shiro kocha Hanmę tylko wtedy, gdy w bongu jest zioło. Nie ma zioła, nie ma miłości. Nie ma miłości, jest kurwa koniec świata. Obaj są dorośli, żaden nie jest dojrzały.",
-  "start": "Nabij bongo",
+  "opis": "zwiazek radziecki. shiro kocha hanme tylko jak w bongo jest zioło. nie ma ziola = nie ma milosci. nie ma milosci = kurwa koniec swiata i atom. obaj sa dorosli ale nikt nie jest dojrzaly. real sigma shit",
+  "start": "nabij to bongo kurwa",
   "shiroKocha": [
-    "Kocham cię, towarzyszu Hanma.",
-    "Marks miał rację. Ty też.",
-    "Jebać milicję, kocham Hanmę.",
-    "Własność prywatna to kradzież. Dawaj bucha.",
-    "Jesteś moim środkiem produkcji.",
-    "Lenin w mauzoleum jest mniej sztywny niż ja teraz.",
-    "Zjadłbym całe Kombinaty Mięsne.",
-    "Religia to opium dla ludu. Ja wolę to."
+    "kocham cie towarzyszu hanma kurwa",
+    "marks mial racje. ty tez. dawaj bucha",
+    "jebac milicje kocham hanme",
+    "wlasnosc prywatna to kradziez. dawaj to zioło",
+    "jestes moim srodkiem produkcji xdddd",
+    "lenin w mauzoleum jest mniej sztywny niz ja teraz",
+    "zjadlbym caly kombinat miesny i jeszcze bym chcial",
+    "religia to opium dla ludu. ja wole to z bonga"
   ],
   "shiroNieKocha": [
-    "Kim pan, kurwa, jest?",
-    "Bongo puste. Serce też.",
-    "Na trzeźwo to ty jesteś brzydki.",
-    "Piszę na ciebie donos.",
-    "Gułag albo zioło. Wybieraj.",
-    "Na trzeźwo widzę, że ten ustrój nie działa.",
-    "Wracam do matki. Do Matki Rosji."
+    "kim pan kurwa jest",
+    "bongo puste. serce tez. koniec",
+    "na trzezw o to ty jestes brzydki w chuj",
+    "pisze na ciebie donos do partii",
+    "gulag albo ziolo. wybieraj debilu",
+    "na trzezw o widze ze ten ustroj nie dziala",
+    "wracam do matki. do matki rosiji. papa"
   ],
-  "shiroNieWidzi": ["Gdzie jest bongo?", "Czemu trzymasz kapustę?", "Kapusty się nie pali, debilu."],
-  "spada": { "mandat": "MANDAT", "kapusta": "KAPUSTA", "milicja": "MILICJA", "smiglowiec": "CIA" },
+  "shiroNieWidzi": [
+    "gdzie jest bongo kurwa",
+    "czemu trzymasz kapuste debilu",
+    "kapusty sie nie pali debilu co ty robisz"
+  ],
+  "spada": {
+    "mandat": "MANDAT",
+    "kapusta": "KAPUSTA",
+    "milicja": "MILICJA",
+    "smiglowiec": "CIA"
+  },
   "napisy": {
-    "mandat": "JEBANY MANDAT",
-    "gwiazda": "ZIOŁO OD PARTII!",
-    "wodka": "NAJEBANY! STEROWANIE NA ODWRÓT",
-    "dolar": "ZDRADA KLASOWA!",
-    "sputnik": "SPUTNIK ŚCIĄGA ZIOŁO",
-    "ostrzezenie": "PSY ZA {s}! SZYKUJ KAPUSTĘ",
-    "chowaj": "CHOWAJ BONGO, KURWA!",
-    "schowane": "TO TYLKO KAPUSTA, PANIE WŁADZO",
-    "konfiskata": "BONGO SKONFISKOWANE. KOMENDANT JUŻ PALI"
+    "mandat": "JEBANY MANDAT XD",
+    "gwiazda": "ZIOŁO OD PARTII KURWA",
+    "wodka": "NAJEBANY!!! STEROWANIE NA ODWROT",
+    "dolar": "ZDRADA KLASOWA DETEKTED",
+    "sputnik": "SPUTNIK SCIAGA ZIOLO Z KOSMOSU",
+    "ostrzezenie": "PSY ZA {s}!!! SZYKUJ KAPUSTE",
+    "chowaj": "CHOWAJ BONGO KURWA SZYBCIEJ",
+    "schowane": "TO TYLKO KAPUSTA PANIE WLADZO SPRAWDZ",
+    "konfiskata": "BONGO SKONFISKOWANE. KOMENDANT JUZ PALI XD"
   },
   "wydarzenia": {
-    "zima": ["Zima stulecia", "Ślisko w chuj. Partia zaprzecza istnieniu zimy."],
-    "inflacja": ["Inflacja", "Gramów dwa razy więcej, starczają na dwa razy krócej."],
-    "pochod": ["Pochód pierwszomajowy", "Gwiazdy lecą z nieba. Obecność dobrowolna i obowiązkowa."],
-    "blackout": ["Dwudziesty stopień zasilania", "Prądu nie ma. Prąd nigdy nie istniał."],
-    "skarbowka": ["Kontrola skarbowa", "Mandat za oddychanie bez zezwolenia."],
-    "cia": ["Amerykanie nadlatują", "CIA chce wam wcisnąć demokrację i mandaty."]
+    "zima": ["zima stulecia", "slisko w chuj. partia zaprzecza ze zima istnieje"],
+    "inflacja": ["inflacja", "gramow 2x wiecej ale starcza na 2x krocej. klasyczny komunizm"],
+    "pochod": ["pochod pierwszomajowy", "gwiazdy leca z nieba. obecnosc dobrowolna i obowiazkowa lol"],
+    "blackout": ["20 stopien zasilania", "pradu nie ma. prad nigdy nie istnial. partia mowi ze swiatlo to burzuazyjna propaganda"],
+    "skarbowka": ["kontrola skarbowa", "mandat za oddychanie bez zezwolenia. klasa"],
+    "cia": ["amerykanie nadlatuja", "cia chce wam wcisnac demokracje i mandaty. jebac ich"]
   },
   "przegrana": [
-    "W bongu zabrakło zioła i Shiro przestał kochać Hanmę. Resztę załatwił atom.",
-    "Prawda donosi: świat się skończył, ale produkcja stali wzrosła o 300%.",
-    "Świat wyjebało w kosmos. Komitet Centralny uznał to za sukces programu kosmicznego.",
-    "Przeżyły tylko karaluchy i jeden komendant milicji. Różnic nie stwierdzono."
+    "w bongo zabraklo ziola i shiro przestalo kochac hanme. reszte zalatwil atom. bye",
+    "prawda donosi: swiat sie skonczyl ale produkcja stali wzrosla o 300%. sukces",
+    "swiat wyjebalo w kosmos. komitet centralny uznal to za sukces programu kosmicznego. okladki gazet",
+    "przezyly tylko karaluchy i jeden komendant milicji. roznic nie stwierdzono. idealny ustroj"
   ],
   "wygrana": [
-    "Pięć lat miłości i pełnego bonga. Partia jest dumna i ma gastro.",
-    "Plan wykonany w 420%. Nikt nie pamięta, jaki był plan.",
-    "Komunizm zadziałał pierwszy raz w historii. Wszyscy byli zjarani."
+    "5 lat milosci i pelnego bonga. partia jest dumna i ma gastro",
+    "plan wykonany w 420%. nikt nie pamieta jaki byl plan. klasycznie",
+    "komunizm zadzialal pierwszy raz w historii. wszyscy byli zjarani. sukces totalny"
   ],
   "rangi": [
-    [0, "Trzeźwy element"],
-    [300, "Kandydat na ćpuna"],
-    [1000, "Zielarz ludowy"],
-    [3000, "Przodownik bucha"],
-    [8000, "Komisarz od bonga"],
-    [20000, "Sekretarz generalnie zjarany"]
+    [0, "trzezwy element"],
+    [300, "kandydat na cpuna"],
+    [1000, "zielarz ludowy"],
+    [3000, "przodownik bucha"],
+    [8000, "komisarz od bonga"],
+    [20000, "sekretarz generalnie zjarany"]
   ],
   "wspolneBongo": {
-    "zyje": "Dorzucają wszyscy gracze. Jak wyschnie, świat kończy się dla każdego.",
-    "martwe": "Wypaliliście wszystko i jest koniec świata. Dorzuć cokolwiek, żeby świat wrócił."
+    "zyje": "dorzucaja wszyscy gracze. jak wyschnie to swiat konczy sie dla kazdego. no shit",
+    "martwe": "wypaliliscie wszystko i jest koniec swiata. dorzuc cokolwiek zeby swiat wrocil kurwa"
   }
 }
