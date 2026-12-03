@@ -1,0 +1,68 @@
+{
+  "tytul": ["Porno", "Bongo"],
+  "opis": "Związek Radziecki. Shiro kocha Hanmę tylko wtedy, gdy w bongu jest zioło. Nie ma zioła, nie ma miłości. Nie ma miłości, jest kurwa koniec świata. Obaj są dorośli, żaden nie jest dojrzały.",
+  "start": "Nabij bongo",
+  "shiroKocha": [
+    "Kocham cię, towarzyszu Hanma.",
+    "Marks miał rację. Ty też.",
+    "Jebać milicję, kocham Hanmę.",
+    "Własność prywatna to kradzież. Dawaj bucha.",
+    "Jesteś moim środkiem produkcji.",
+    "Lenin w mauzoleum jest mniej sztywny niż ja teraz.",
+    "Zjadłbym całe Kombinaty Mięsne.",
+    "Religia to opium dla ludu. Ja wolę to."
+  ],
+  "shiroNieKocha": [
+    "Kim pan, kurwa, jest?",
+    "Bongo puste. Serce też.",
+    "Na trzeźwo to ty jesteś brzydki.",
+    "Piszę na ciebie donos.",
+    "Gułag albo zioło. Wybieraj.",
+    "Na trzeźwo widzę, że ten ustrój nie działa.",
+    "Wracam do matki. Do Matki Rosji."
+  ],
+  "shiroNieWidzi": ["Gdzie jest bongo?", "Czemu trzymasz kapustę?", "Kapusty się nie pali, debilu."],
+  "spada": { "mandat": "MANDAT", "kapusta": "KAPUSTA", "milicja": "MILICJA", "smiglowiec": "CIA" },
+  "napisy": {
+    "mandat": "JEBANY MANDAT",
+    "gwiazda": "ZIOŁO OD PARTII!",
+    "wodka": "NAJEBANY! STEROWANIE NA ODWRÓT",
+    "dolar": "ZDRADA KLASOWA!",
+    "sputnik": "SPUTNIK ŚCIĄGA ZIOŁO",
+    "ostrzezenie": "PSY ZA {s}! SZYKUJ KAPUSTĘ",
+    "chowaj": "CHOWAJ BONGO, KURWA!",
+    "schowane": "TO TYLKO KAPUSTA, PANIE WŁADZO",
+    "konfiskata": "BONGO SKONFISKOWANE. KOMENDANT JUŻ PALI"
+  },
+  "wydarzenia": {
+    "zima": ["Zima stulecia", "Ślisko w chuj. Partia zaprzecza istnieniu zimy."],
+    "inflacja": ["Inflacja", "Gramów dwa razy więcej, starczają na dwa razy krócej."],
+    "pochod": ["Pochód pierwszomajowy", "Gwiazdy lecą z nieba. Obecność dobrowolna i obowiązkowa."],
+    "blackout": ["Dwudziesty stopień zasilania", "Prądu nie ma. Prąd nigdy nie istniał."],
+    "skarbowka": ["Kontrola skarbowa", "Mandat za oddychanie bez zezwolenia."],
+    "cia": ["Amerykanie nadlatują", "CIA chce wam wcisnąć demokrację i mandaty."]
+  },
+  "przegrana": [
+    "W bongu zabrakło zioła i Shiro przestał kochać Hanmę. Resztę załatwił atom.",
+    "Prawda donosi: świat się skończył, ale produkcja stali wzrosła o 300%.",
+    "Świat wyjebało w kosmos. Komitet Centralny uznał to za sukces programu kosmicznego.",
+    "Przeżyły tylko karaluchy i jeden komendant milicji. Różnic nie stwierdzono."
+  ],
+  "wygrana": [
+    "Pięć lat miłości i pełnego bonga. Partia jest dumna i ma gastro.",
+    "Plan wykonany w 420%. Nikt nie pamięta, jaki był plan.",
+    "Komunizm zadziałał pierwszy raz w historii. Wszyscy byli zjarani."
+  ],
+  "rangi": [
+    [0, "Trzeźwy element"],
+    [300, "Kandydat na ćpuna"],
+    [1000, "Zielarz ludowy"],
+    [3000, "Przodownik bucha"],
+    [8000, "Komisarz od bonga"],
+    [20000, "Sekretarz generalnie zjarany"]
+  ],
+  "wspolneBongo": {
+    "zyje": "Dorzucają wszyscy gracze. Jak wyschnie, świat kończy się dla każdego.",
+    "martwe": "Wypaliliście wszystko i jest koniec świata. Dorzuć cokolwiek, żeby świat wrócił."
+  }
+}
