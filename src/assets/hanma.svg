@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 240 320" stroke="#0b0809" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M88 262l-5 50h31l6-34 6 34h31l-5-50z" fill="#1d1a20"/>
+<path d="M76 190q44-18 88 0l10 82H66z" fill="#26222b"/>
+<path d="M104 184l16 42 16-42z" fill="#f4e8d2"/><path d="M116 194h8l3 24-7 10-7-10z" fill="#c8201f" stroke-width="2"/>
+<path d="M78 194q-32 24-26 58l18 2q0-22 16-36z" fill="#26222b"/>
+<path d="M162 194q30 8 46 2l4 20q-28 10-50-2z" fill="#26222b"/>
+<circle cx="61" cy="260" r="13" fill="#efc9ae"/><circle cx="214" cy="205" r="14" fill="#efc9ae"/>
+<g fill="#0b0809" stroke="none" font-family="sans-serif" font-weight="700" font-size="14"><text x="54" y="265">罰</text><text x="207" y="210">罪</text></g>
+<path d="M42 118q-16-4-14 16t20 18zM198 118q16-4 14 16t-20 18z" fill="#efc9ae"/>
+<path d="M44 70V92q0 100 76 102t76-102V70z" fill="#f3d2b8"/>
+<path d="M36 128Q22 74 44 48l-8-18 26 4 4-24 24 14 18-22 16 20 24-18 6 26 28-10-4 24 24 8-10 18q18 30 4 58l-14-32-18 14-8-30-24 24-12-30-18 30-18-26-14 32-18-16z" fill="#1c181f"/>
+<path d="M104 22l20-14 12 22q2 34-16 62-14-34-16-70z" fill="#f0c23b"/><path d="M142 28l16-12 4 24q0 22-12 38-8-24-8-50z" fill="#f0c23b"/>
+<path d="M66 108l30 6M174 108l-30 6" stroke-width="5"/>
+<path d="M62 126q18-8 36 2-4 16-18 16t-18-18zM178 126q-18-8-36 2 4 16 18 16t18-18z" fill="#fff"/>
+<circle cx="82" cy="133" r="7" fill="#f0b51f" stroke-width="2"/><circle cx="158" cy="133" r="7" fill="#f0b51f" stroke-width="2"/>
+<path d="M58 125q20-8 42 3M182 125q-20-8-42 3" fill="none" stroke-width="6"/>
+<path d="M90 160q32 10 62-6-8 28-32 28-22 0-30-22z" fill="#fff"/><path d="M96 170q26 8 50-4M108 164v14M122 165v16M136 162v14" fill="none" stroke-width="2"/>
+<path d="M36 152v12" stroke-width="3"/><path d="M31 164h10v34H31z" fill="#f0c23b" stroke-width="3"/>
+</svg>
